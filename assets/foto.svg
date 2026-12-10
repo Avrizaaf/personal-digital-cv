@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500">
+  <!-- Placeholder foto. Ganti dengan foto asli (assets/foto.jpg) lalu ubah src di index.html -->
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#20272f"/><stop offset="1" stop-color="#141a1f"/></linearGradient></defs>
+  <rect width="400" height="500" fill="url(#g)"/>
+  <circle cx="200" cy="200" r="80" fill="#2b343e"/>
+  <path d="M70 500c0-90 58-158 130-158s130 68 130 158z" fill="#2b343e"/>
+  <text x="200" y="218" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-weight="700" font-size="50" fill="#79b8ac">AA</text>
+  <text x="200" y="44" text-anchor="middle" font-family="monospace" font-size="16" fill="#5f6b76">ganti dengan foto kamu</text>
+</svg>

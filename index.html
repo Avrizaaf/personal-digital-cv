@@ -1,0 +1,824 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Avriza Aziz Faturrohman — Personal Digital CV</title>
+    <meta
+      name="claude:search"
+      content="Personal digital CV website for a telecommunications engineering student, with a calm dark theme and a Grafana-style project illustration. Visitors scroll through profile, about, education, skills, experience, filterable projects, certificates and contact. Dark charcoal page with soft teal and warm sand accents; a portfolio or resume site."
+    />
+    <meta
+      name="description"
+      content="CV digital Avriza Aziz Faturrohman, mahasiswa D4 Teknik Telekomunikasi Politeknik Negeri Semarang. Jaringan komputer, SCADA, dan dashboard monitoring Grafana."
+    />
+    <meta name="author" content="Avriza Aziz Faturrohman" />
+    <meta
+      property="og:title"
+      content="Avriza Aziz Faturrohman — Personal Digital CV"
+    />
+    <meta
+      property="og:description"
+      content="Mahasiswa D4 Teknik Telekomunikasi | Jaringan Komputer, SCADA & Grafana"
+    />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#101418" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Lewati ke konten</a>
+
+    <!-- ============ NAVIGASI ============ -->
+    <header class="nav" id="top">
+      <div class="nav-in">
+        <a href="#profile" class="brand" aria-label="Kembali ke atas">
+          <span class="brand-dot" aria-hidden="true"></span> Avriza<b>.</b>
+        </a>
+        <button
+          class="burger"
+          id="burger"
+          aria-label="Buka menu"
+          aria-expanded="false"
+          aria-controls="menu"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <nav id="menu" class="menu" aria-label="Navigasi utama">
+          <a href="#about">About</a>
+          <a href="#education">Education</a>
+          <a href="#skills">Skills</a>
+          <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+          <a href="#certificates">Certificates</a>
+          <a href="#contact" class="menu-cta">Contact</a>
+        </nav>
+      </div>
+      <div class="progress" aria-hidden="true"><i id="progress"></i></div>
+    </header>
+
+    <main id="main">
+      <!-- ============ 1. PERSONAL PROFILE ============ -->
+      <section class="hero" id="profile">
+        <canvas id="net" class="net" aria-hidden="true"></canvas>
+        <div class="hero-grid">
+          <div class="hero-photo reveal">
+            <img
+              src="assets/foto.jpeg"
+              alt="Foto Avriza Aziz Faturrohman"
+              width="400"
+              height="500"
+            />
+            <span class="badge">Open to work</span>
+          </div>
+          <div class="hero-text reveal">
+            <p class="kicker">
+              Mahasiswa D4 Teknik Telekomunikasi · Politeknik Negeri Semarang
+            </p>
+            <h1>Avriza Aziz<br />Faturrohman</h1>
+            <p class="role">
+              Saya fokus di
+              <span id="typed" class="typed">jaringan komputer</span
+              ><span class="caret" aria-hidden="true"></span>
+            </p>
+            <p class="lead">
+              Senang mengubah data operasional jadi tampilan yang mudah dibaca.
+              Pernah magang di PT PLN (Persero) UP2B Jateng &amp; DIY, membangun
+              dashboard pemantauan skema kelistrikan dengan Grafana.
+            </p>
+            <div class="cta">
+              <a href="#projects" class="btn btn-main">Lihat proyek</a>
+              <a href="#contact" class="btn btn-line">Hubungi saya</a>
+              <a
+                href="assets/CV-ATS-Avriza-Aziz-Faturrohman.pdf"
+                class="btn btn-ghost"
+                download
+                >Unduh CV ATS (PDF)</a
+              >
+            </div>
+          </div>
+        </div>
+
+        <dl class="quick reveal">
+          <div>
+            <dt>Program studi</dt>
+            <dd>D4 Teknik Telekomunikasi</dd>
+          </div>
+          <div>
+            <dt>Angkatan</dt>
+            <dd>2023</dd>
+          </div>
+          <div>
+            <dt>Pengalaman</dt>
+            <dd>Magang PLN UP2B Jateng &amp; DIY</dd>
+          </div>
+          <div>
+            <dt>Domisili</dt>
+            <dd>Tangerang, Banten</dd>
+          </div>
+        </dl>
+      </section>
+
+      <!-- ============ 2. ABOUT ME ============ -->
+      <section class="band" id="about">
+        <div class="wrap two">
+          <div class="reveal">
+            <h2>About me</h2>
+            <p>
+              Saya mahasiswa semester 7 D4 Teknik Telekomunikasi di Politeknik
+              Negeri Semarang dengan minat utama di jaringan komputer, sistem
+              komunikasi, dan monitoring sistem tenaga listrik berbasis SCADA.
+            </p>
+            <p>
+              Selama magang di PT PLN (Persero) UP2B Jateng &amp; DIY, saya
+              belajar langsung bagaimana data operasional kelistrikan dipantau
+              secara real-time, dan pengalaman itu yang saya kembangkan menjadi
+              tugas akhir. Di luar kelas, saya aktif di POLINES TV sebagai
+              eksekutif.
+            </p>
+            <h3 class="sub">Minat dan hobi</h3>
+            <ul class="hobbies">
+              <li>Sepak bola</li>
+              <li>Bermain game</li>
+              <li>Belajar hal baru</li>
+            </ul>
+          </div>
+          <div class="reveal">
+            <dl class="facts">
+              <div>
+                <dt>Karakter</dt>
+                <dd>Teliti, cepat beradaptasi, bertanggung jawab</dd>
+              </div>
+              <div>
+                <dt>Fokus</dt>
+                <dd>Jaringan komputer, SCADA, monitoring data</dd>
+              </div>
+              <div>
+                <dt>Lokasi</dt>
+                <dd>Tangerang, Banten, Indonesia</dd>
+              </div>
+              <div>
+                <dt>Status</dt>
+                <dd>Mahasiswa semester 7</dd>
+              </div>
+            </dl>
+            <article class="card card-accent">
+              <h3>Tujuan karier</h3>
+              <p>
+                Menjadi network / SCADA engineer di sektor telekomunikasi dan
+                kelistrikan, salah satunya di PLN.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ 3. EDUCATION ============ -->
+      <section class="band band-alt" id="education">
+        <div class="wrap">
+          <h2 class="reveal">Education</h2>
+          <ol class="timeline">
+            <li class="reveal">
+              <span class="t-date">2023 – sekarang</span>
+              <div class="t-body">
+                <h3>Politeknik Negeri Semarang</h3>
+                <p class="muted">
+                  Sarjana Terapan (D4) Teknik Telekomunikasi · Jurusan Teknik
+                  Elektro
+                </p>
+                <p>
+                  Mata kuliah relevan: Jaringan Komputer, Sistem Komunikasi
+                  Optik, Antena &amp; Propagasi, Manajemen Jaringan
+                  Telekomunikasi, Artificial Intelligence.
+                </p>
+              </div>
+            </li>
+            <li class="reveal">
+              <span class="t-date">2019 – 2023</span>
+              <div class="t-body">
+                <h3>Asy-Syukriyyah Islamic School</h3>
+                <p class="muted">IPA</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ============ 4. SKILLS ============ -->
+      <section class="band" id="skills">
+        <div class="wrap">
+          <h2 class="reveal">Skills</h2>
+          <div class="tabs reveal" role="tablist" aria-label="Kategori skill">
+            <button
+              role="tab"
+              aria-selected="true"
+              aria-controls="sk-tech"
+              id="tab-tech"
+              class="tab"
+            >
+              Teknis
+            </button>
+            <button
+              role="tab"
+              aria-selected="false"
+              aria-controls="sk-tools"
+              id="tab-tools"
+              class="tab"
+            >
+              Tools &amp; software
+            </button>
+            <button
+              role="tab"
+              aria-selected="false"
+              aria-controls="sk-soft"
+              id="tab-soft"
+              class="tab"
+            >
+              Nonteknis
+            </button>
+            <button
+              role="tab"
+              aria-selected="false"
+              aria-controls="sk-lang"
+              id="tab-lang"
+              class="tab"
+            >
+              Bahasa
+            </button>
+          </div>
+          <div class="panels reveal">
+            <div
+              role="tabpanel"
+              id="sk-tech"
+              aria-labelledby="tab-tech"
+              class="chips"
+            ></div>
+            <div
+              role="tabpanel"
+              id="sk-tools"
+              aria-labelledby="tab-tools"
+              class="chips"
+              hidden
+            ></div>
+            <div
+              role="tabpanel"
+              id="sk-soft"
+              aria-labelledby="tab-soft"
+              class="chips"
+              hidden
+            ></div>
+            <div
+              role="tabpanel"
+              id="sk-lang"
+              aria-labelledby="tab-lang"
+              class="chips"
+              hidden
+            ></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ 5. EXPERIENCE ============ -->
+      <section class="band band-yellow" id="experience">
+        <div class="wrap">
+          <h2 class="reveal">Experience</h2>
+          <div class="xp">
+            <article class="xp-item reveal">
+              <p class="xp-date">Feb – Agu 2026</p>
+              <div class="xp-card">
+                <p class="xp-type">Magang industri</p>
+                <h3>PT PLN (Persero) UP2B Jateng &amp; DIY</h3>
+                <p class="xp-role">
+                  Divisi Fasilitas Operasi (FASOP) · Ungaran, Jawa Tengah
+                </p>
+                <ul>
+                  <li>
+                    Memantau kondisi sistem tenaga listrik secara real-time
+                    melalui dashboard Grafana dan SCADA.
+                  </li>
+                  <li>
+                    Mengolah data operasional di Excel, membuat tabel di basis
+                    data (pgAdmin, SQL Server), lalu menyajikannya di dashboard
+                    Grafana.
+                  </li>
+                  <li>
+                    Menambahkan host baru di Zabbix untuk monitoring perangkat
+                    jaringan dan server.
+                  </li>
+                  <li>
+                    Memperbarui data dan membantu administrasi sistem dari jarak
+                    jauh menggunakan RealVNC Viewer.
+                  </li>
+                </ul>
+              </div>
+            </article>
+            <article class="xp-item reveal">
+              <p class="xp-date">2024 – 2025</p>
+              <div class="xp-card">
+                <p class="xp-type">Organisasi</p>
+                <h3>POLINES TV</h3>
+                <p class="xp-role">Eksekutif · Politeknik Negeri Semarang</p>
+                <ul>
+                  <li>
+                    Pengawas kegiatan Dies Natalis Politeknik Negeri Semarang
+                    2025.
+                  </li>
+                  <li>
+                    Kameramen Wisuda Pusat Politeknik Negeri Semarang 2024.
+                  </li>
+                  <li>
+                    Kameramen Indonesia International Invention Expo (IIEX)
+                    2024.
+                  </li>
+                  <li>Kameramen Open House Politeknik Negeri Semarang 2024.</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ 6. PROJECTS ============ -->
+      <section class="band" id="projects">
+        <div class="wrap">
+          <h2 class="reveal">Projects</h2>
+          <article class="ta reveal">
+            <div class="ta-art" aria-hidden="true">
+              <svg viewBox="0 0 520 330">
+                <rect
+                  x="0"
+                  y="0"
+                  width="520"
+                  height="330"
+                  rx="16"
+                  fill="#0d1115"
+                />
+                <rect
+                  x="0"
+                  y="0"
+                  width="520"
+                  height="38"
+                  rx="16"
+                  fill="#1a2027"
+                />
+                <rect x="0" y="22" width="520" height="16" fill="#1a2027" />
+                <text
+                  x="18"
+                  y="24"
+                  fill="#98a2ad"
+                  font-family="IBM Plex Mono, monospace"
+                  font-size="12"
+                >
+                  List Skema
+                </text>
+                <text
+                  x="502"
+                  y="24"
+                  fill="#5f6b76"
+                  font-family="IBM Plex Mono, monospace"
+                  font-size="11"
+                  text-anchor="end"
+                >
+                  refresh 10s
+                </text>
+                <g
+                  font-family="IBM Plex Mono, monospace"
+                  font-size="11"
+                  fill="#5f6b76"
+                >
+                  <text x="18" y="62">SKEMA</text>
+                  <text x="150" y="62">SWITCH</text>
+                  <text x="228" y="62">TRIP</text>
+                  <text x="290" y="62">ALARM</text>
+                  <text x="370" y="62">MW</text>
+                </g>
+                <g
+                  font-family="IBM Plex Sans, sans-serif"
+                  font-size="13"
+                  fill="#e7eaee"
+                >
+                  <rect
+                    x="10"
+                    y="72"
+                    width="500"
+                    height="30"
+                    rx="6"
+                    fill="#141a1f"
+                  />
+                  <text x="18" y="92">Skema A</text>
+                  <rect
+                    x="150"
+                    y="80"
+                    width="54"
+                    height="16"
+                    rx="8"
+                    fill="#79b8ac"
+                  />
+                  <rect
+                    x="228"
+                    y="80"
+                    width="40"
+                    height="16"
+                    rx="8"
+                    fill="#2a3139"
+                  />
+                  <rect
+                    x="290"
+                    y="80"
+                    width="40"
+                    height="16"
+                    rx="8"
+                    fill="#2a3139"
+                  />
+                  <text x="370" y="92">112,4</text>
+                  <rect
+                    x="10"
+                    y="106"
+                    width="500"
+                    height="30"
+                    rx="6"
+                    fill="#141a1f"
+                  />
+                  <text x="18" y="126">Skema B</text>
+                  <rect
+                    x="150"
+                    y="114"
+                    width="54"
+                    height="16"
+                    rx="8"
+                    fill="#79b8ac"
+                  />
+                  <rect
+                    x="228"
+                    y="114"
+                    width="40"
+                    height="16"
+                    rx="8"
+                    fill="#2a3139"
+                  />
+                  <rect
+                    x="290"
+                    y="114"
+                    width="40"
+                    height="16"
+                    rx="8"
+                    fill="#d9a066"
+                  />
+                  <text x="370" y="126">87,9</text>
+                  <rect
+                    x="10"
+                    y="140"
+                    width="500"
+                    height="30"
+                    rx="6"
+                    fill="#141a1f"
+                  />
+                  <text x="18" y="160">Skema C</text>
+                  <rect
+                    x="150"
+                    y="148"
+                    width="54"
+                    height="16"
+                    rx="8"
+                    fill="#79b8ac"
+                  />
+                  <rect
+                    x="228"
+                    y="148"
+                    width="40"
+                    height="16"
+                    rx="8"
+                    fill="#2a3139"
+                  />
+                  <rect
+                    x="290"
+                    y="148"
+                    width="40"
+                    height="16"
+                    rx="8"
+                    fill="#2a3139"
+                  />
+                  <text x="370" y="160">64,2</text>
+                </g>
+                <rect
+                  x="10"
+                  y="186"
+                  width="330"
+                  height="132"
+                  rx="10"
+                  fill="#141a1f"
+                />
+                <text
+                  x="24"
+                  y="208"
+                  fill="#98a2ad"
+                  font-family="IBM Plex Mono, monospace"
+                  font-size="11"
+                >
+                  Beban MW · 24 jam
+                </text>
+                <polyline
+                  points="24,290 60,278 96,284 132,250 168,258 204,232 240,240 276,214 312,222 328,210"
+                  fill="none"
+                  stroke="#79b8ac"
+                  stroke-width="3"
+                  stroke-linejoin="round"
+                />
+                <line
+                  x1="24"
+                  y1="228"
+                  x2="328"
+                  y2="228"
+                  stroke="#d9a066"
+                  stroke-width="1.5"
+                  stroke-dasharray="5 5"
+                />
+                <rect
+                  x="352"
+                  y="186"
+                  width="158"
+                  height="62"
+                  rx="10"
+                  fill="#141a1f"
+                />
+                <text
+                  x="366"
+                  y="208"
+                  fill="#98a2ad"
+                  font-family="IBM Plex Mono, monospace"
+                  font-size="11"
+                >
+                  Arus I / Limit
+                </text>
+                <text
+                  x="366"
+                  y="236"
+                  fill="#e7eaee"
+                  font-family="Archivo, sans-serif"
+                  font-weight="700"
+                  font-size="20"
+                >
+                  412 / 600 A
+                </text>
+                <rect
+                  x="352"
+                  y="256"
+                  width="158"
+                  height="62"
+                  rx="10"
+                  fill="#141a1f"
+                />
+                <text
+                  x="366"
+                  y="278"
+                  fill="#98a2ad"
+                  font-family="IBM Plex Mono, monospace"
+                  font-size="11"
+                >
+                  Kualitas data
+                </text>
+                <circle cx="372" cy="301" r="6" fill="#79b8ac" />
+                <text
+                  x="386"
+                  y="306"
+                  fill="#e7eaee"
+                  font-family="IBM Plex Sans, sans-serif"
+                  font-size="14"
+                >
+                  OK
+                </text>
+              </svg>
+              <p class="ta-note">Ilustrasi tampilan, bukan data asli PLN</p>
+            </div>
+            <div class="ta-body">
+              <p class="proj-tag">
+                Tugas akhir · Magang PLN UP2B Jateng &amp; DIY
+              </p>
+              <h3>
+                Rancang Bangun Dashboard Visualisasi Pemantauan Status dan Beban
+                Skema Kelistrikan Menggunakan Grafana
+              </h3>
+              <p>
+                Dashboard Grafana untuk operator Divisi FASOP agar kondisi
+                setiap skema kelistrikan bisa dibaca sekilas, tanpa membuka data
+                mentah di basis data.
+              </p>
+              <ul class="ta-points">
+                <li>
+                  <b>List Skema</b> merangkum status Switch, Trip, dan Alarm
+                  setiap skema beserta beban MW-nya.
+                </li>
+                <li>
+                  <b>Detail Skema</b> menampilkan GI, bay, tahap, Arus I
+                  dibanding Limit Arus, dan grafik historis MW skema yang
+                  dipilih.
+                </li>
+                <li>
+                  Query SQL lintas basis data: PROSIS untuk status, arus, dan
+                  limit (tabel bay_mapping), HISTORICAL untuk nilai MW terbaru
+                  dan historis.
+                </li>
+                <li>
+                  Warna dan value mapping (OK/NOK) supaya kondisi tidak normal
+                  langsung terlihat.
+                </li>
+              </ul>
+              <ul class="stack-tags">
+                <li>Grafana</li>
+                <li>Microsoft SQL Server</li>
+                <li>SCADA</li>
+                <li>PROSIS &amp; HISTORICAL</li>
+                <li>Query SQL</li>
+              </ul>
+            </div>
+          </article>
+
+          <div class="prak-head reveal">
+            <h3 class="sub-h">Praktikum di kampus</h3>
+            <p class="muted">
+              Hasil praktikum yang membentuk dasar keahlian saya di Teknik
+              Telekomunikasi.
+            </p>
+          </div>
+          <div class="prak" id="prak-list"></div>
+        </div>
+      </section>
+
+      <!-- ============ 7. CERTIFICATES ============ -->
+      <section class="band band-alt" id="certificates">
+        <div class="wrap">
+          <h2 class="reveal">Certificates</h2>
+          <div class="certs">
+            <article class="cert reveal">
+              <div class="cert-ic" aria-hidden="true">
+                <svg viewBox="0 0 48 48">
+                  <circle
+                    cx="24"
+                    cy="20"
+                    r="12"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="3"
+                  />
+                  <path
+                    d="M17 30l-3 14 10-5 10 5-3-14"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="3"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <div>
+                <h3>CCNA: Introduction to Networks</h3>
+                <p class="muted">Cisco Networking Academy · 2025</p>
+                <!-- ISI: <a href="LINK_CREDLY" class="link" target="_blank" rel="noopener">Lihat kredensial</a> -->
+              </div>
+            </article>
+            <article class="cert reveal">
+              <div class="cert-ic" aria-hidden="true">
+                <svg viewBox="0 0 48 48">
+                  <circle
+                    cx="24"
+                    cy="20"
+                    r="12"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="3"
+                  />
+                  <path
+                    d="M17 30l-3 14 10-5 10 5-3-14"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="3"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <div>
+                <h3>Linux Unhatched</h3>
+                <p class="muted">Cisco Networking Academy</p>
+                <!-- ISI: <a href="LINK_CREDLY" class="link" target="_blank" rel="noopener">Lihat kredensial</a> -->
+              </div>
+            </article>
+            <article class="cert reveal">
+              <div class="cert-ic cert-ic-aqua" aria-hidden="true">
+                <b>575</b>
+              </div>
+              <div>
+                <h3>TOEIC Listening &amp; Reading</h3>
+                <p class="muted">ETS · skor 575 · 2026</p>
+              </div>
+            </article>
+            <article class="cert reveal">
+              <div class="cert-ic" aria-hidden="true">
+                <svg viewBox="0 0 48 48">
+                  <circle
+                    cx="24"
+                    cy="20"
+                    r="12"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="3"
+                  />
+                  <path
+                    d="M17 30l-3 14 10-5 10 5-3-14"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="3"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <div>
+                <h3>Certificate of Achievement: Praktik Kerja Lapangan</h3>
+                <p class="muted">
+                  PT PLN (Persero) UP2B Jawa Tengah &amp; D.I. Yogyakarta · 23
+                  Februari – 21 Agustus 2026
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ 8. CONTACT ============ -->
+      <section class="band band-ink" id="contact">
+        <div class="wrap two">
+          <div class="reveal">
+            <h2>Mari terhubung</h2>
+            <p>
+              Terbuka untuk magang, proyek kolaborasi, dan diskusi seputar
+              jaringan, SCADA, dan monitoring data. Cara paling cepat
+              menghubungi saya lewat email atau LinkedIn.
+            </p>
+            <div class="copy-row">
+              <code id="email-text">avrizaaziz05@gmail.com</code>
+              <button class="btn btn-main" id="copy-email" type="button">
+                Salin email
+              </button>
+            </div>
+            <p
+              class="copy-msg"
+              id="copy-msg"
+              role="status"
+              aria-live="polite"
+            ></p>
+            <a
+              href="assets/CV-ATS-Avriza-Aziz-Faturrohman.pdf"
+              class="btn btn-yellow"
+              download
+              >Unduh CV ATS (PDF)</a
+            >
+          </div>
+          <ul class="contacts reveal">
+            <li>
+              <span>Email</span
+              ><a href="mailto:avrizaaziz05@gmail.com"
+                >avrizaaziz05@gmail.com</a
+              >
+            </li>
+            <li>
+              <span>LinkedIn</span
+              ><a
+                href="https://www.linkedin.com/in/avriza-aziz-840444364/"
+                target="_blank"
+                rel="noopener"
+                >linkedin.com/in/avriza-aziz-840444364</a
+              >
+            </li>
+            <li>
+              <span>GitHub</span
+              ><a
+                href="https://github.com/Avrizaaf"
+                target="_blank"
+                rel="noopener"
+                >github.com/Avrizaaf</a
+              >
+            </li>
+            <li>
+              <span>Lokasi</span>
+              <p>Tangerang, Banten</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <p>
+        © <span id="year">2026</span> Avriza Aziz Faturrohman · Dibuat dengan
+        HTML, CSS &amp; JavaScript (vibe coding) · Di-host di Vercel
+      </p>
+      <a href="#profile" class="link">Kembali ke atas ↑</a>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
